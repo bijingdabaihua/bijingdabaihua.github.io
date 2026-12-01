@@ -12,7 +12,7 @@ const projects: Project[] = [
       '目前还没做玻璃和透射，景深也先关着。下一步想补材质和场景，再回头处理加载性能。',
     ],
     url: 'https://github.com/bijingdabaihua/Prism',
-    demo: 'https://bijingdabaihua.github.io/Prism/',
+    demo: 'https://bijingdabaihua.github.io/prism/',
     cover: '/images/prism.jpg',
     tech: ['TypeScript', 'WebGPU', 'WGSL', 'Path Tracing'],
     highlights: [

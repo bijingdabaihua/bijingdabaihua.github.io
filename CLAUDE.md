@@ -5,7 +5,7 @@
 这是 bijingdabaihua 的个人主页与技术博客，不是求职作品集。先像一个“人”的站点：自我介绍、项目、文章、想法。求职是附带结果，不要把它做成首页的主叙事。
 
 线上地址：<https://bijingdabaihua.github.io/>
-Prism Demo：<https://bijingdabaihua.github.io/Prism/>
+Prism Demo：<https://bijingdabaihua.github.io/prism/>
 
 ## 基本约定
 

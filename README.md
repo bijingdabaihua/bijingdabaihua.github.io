@@ -3,7 +3,7 @@
 个人主页与技术博客：项目、文章，以及一些还没想明白的问题。
 
 - 首页：<https://bijingdabaihua.github.io/>
-- Prism 在线 Demo：<https://bijingdabaihua.github.io/Prism/>
+- Prism 在线 Demo：<https://bijingdabaihua.github.io/prism/>
 - 文章：<https://bijingdabaihua.github.io/writing/>
 
 ## 技术栈

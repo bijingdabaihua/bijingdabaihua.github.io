@@ -5,7 +5,7 @@ summary: Prism 的技术笔记：为什么不用 three.js、两级 BVH 怎么建
 tags: [WebGPU, 图形学, 路径追踪]
 ---
 
-[Prism](https://bijingdabaihua.github.io/Prism/) 是我用 TypeScript + WGSL 从零写的 WebGPU 路径追踪器。它不依赖 three.js，也没有现成的 BVH 库：场景怎么组织、光线怎么求交、采样怎么分配，都是自己定的。
+[Prism](https://bijingdabaihua.github.io/prism/) 是我用 TypeScript + WGSL 从零写的 WebGPU 路径追踪器。它不依赖 three.js，也没有现成的 BVH 库：场景怎么组织、光线怎么求交、采样怎么分配，都是自己定的。
 
 这篇文章记录几个真正花时间的设计决定，以及它们背后的取舍。
 
@@ -83,6 +83,6 @@ Prism 现在能稳定渲染 PBR + glTF + 位移场景，但离「完整」还有
 
 ## 最后
 
-如果想看实际画面，可以直接打开[在线 Demo](https://bijingdabaihua.github.io/Prism/)；源码在 [GitHub](https://github.com/bijingdabaihua/Prism)。需要支持 WebGPU 的浏览器，首次加载会下载几十 MB 的场景资产。
+如果想看实际画面，可以直接打开[在线 Demo](https://bijingdabaihua.github.io/prism/)；源码在 [GitHub](https://github.com/bijingdabaihua/Prism)。需要支持 WebGPU 的浏览器，首次加载会下载几十 MB 的场景资产。
 
 有想法或问题，欢迎来邮件交流。
